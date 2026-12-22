@@ -1,0 +1,17 @@
+entrypoints:
+  default: concatenate.R
+  concatenate: concatenate.R
+  prep_sum_species: prep_sum_species.R
+  prep_sum_flex: prep_sum_flex.R
+  prep_passthrough: prep_passthrough.R
+
+templates:
+  repo: https://github.com/omni-scrna/boilerplate
+  ref: main
+  lang: r
+
+benchmarks:
+  - name: ambient-plan
+    repo: https://github.com/omni-scrna/ambient-plan
+    plan: benchmark_conda.yaml
+    ref: main

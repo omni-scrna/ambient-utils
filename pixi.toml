@@ -1,0 +1,15 @@
+[workspace]
+channels = ["conda-forge", "bioconda"]
+name = "ambient-utils"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[dependencies]
+r-base = ">=4.4"
+bioconductor-singlecellexperiment = "*"
+bioconductor-anndatar = "*"
+r-matrix = "*"
+r-data.table = "*"
+r-babelgene = "*"
+r-argparser = "*"
+r-jsonlite = "*"
